@@ -2,7 +2,7 @@
 
 ## 1.0.0 (not released yet)
 
-The first release for MagicMirror's module list. In short:
+The first release. In short:
 
 - **A world map of your trips.** A pin for every place, in each traveler's color or gold for trips taken together, and hollow pins for planned trips. Visited countries can be shaded too (`shadeCountries`). Four map shapes, a Digital theme for mirrors and an Analog (paper and ink) theme for TVs and frames.
 - **People, Years and Months tabs.** View all trips, trips together, each person's trips, a year or a month. The mirror takes turns through the tab on screen, and the colors follow it.
